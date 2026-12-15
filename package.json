@@ -35,7 +35,7 @@
     "storybook:build": "tsc && build-storybook"
   },
   "dependencies": {
-    "katex": "^0.16.11",
+    "katex": "^0.18.2",
     "jsxgraph": "^1.9.2",
     "lit": "^2.8.0"
   },
